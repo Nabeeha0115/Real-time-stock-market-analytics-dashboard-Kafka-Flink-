@@ -1,0 +1,6 @@
+streamlit
+pandas
+kafka-python
+plotly
+mysql-connector-python
+pyflink

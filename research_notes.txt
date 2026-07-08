@@ -1,0 +1,35 @@
+Project Title:
+
+Real-Time Stock Market Analytics Dashboard using Kafka and Flink
+
+
+Objectives:
+
+1. Process stock data in real time
+
+2. Detect stock trends
+
+3. Perform stream analytics
+
+4. Reduce latency
+
+5. Display real-time dashboard
+
+
+Architecture:
+
+Producer
+↓
+
+Kafka
+↓
+
+Flink
+
+↓
+
+MySQL
+
+↓
+
+Streamlit Dashboard
